@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .slider-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .slides img {
+            height: 500px;
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <section id="gallery">
+        <h2>car gallery</h2>
+        <div class="slider-container">
+            <button class="nav-btn prev" onclick="changeSlide(-1)">❮</button>
+            <div class="slides" id="slides">
+                <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=500&w=1000"
+                    alt="Car 1">
+                <img src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=500&w=1000"
+                    alt="Car 2">
+                <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=500&w=1000"
+                    alt="Car 3">
+                <img src="https://images.pexels.com/photos/248687/pexels-photo-248687.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=500&w=1000"
+                    alt="Car 4">
+                <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=500&w=1000"
+                    alt="Car 5">
+            </div>
+            <button class="nav-btn next" onclick="changeSlide(1)">❯</button>
+            <div class="dots" if="dots"></div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
